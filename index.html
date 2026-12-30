@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="description" content="Mothlight Arcade — flutter a moth through the lantern-lit night. Collect glowing lights, dodge the lamp-posts, beat your best.">
+  <title>Mothlight Arcade</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="app">
+    <canvas id="game" aria-label="Mothlight game area" role="img"></canvas>
+
+    <div id="hud" aria-live="polite">
+      <div class="hud-item"><span class="label">Light</span><span id="score">0</span></div>
+      <div class="hud-item"><span class="label">Best</span><span id="best">0</span></div>
+    </div>
+
+    <div id="overlay" class="overlay">
+      <div class="card">
+        <h1>Mothlight <span>Arcade</span></h1>
+        <p id="overlay-msg">Flutter through the night. Gather the glowing lanterns and keep clear of the lamp-posts.</p>
+        <button id="start-btn" class="btn">Start flying</button>
+        <p class="hint">
+          <kbd>Space</kbd> / <kbd>↑</kbd> / tap to flutter &nbsp;·&nbsp; <kbd>P</kbd> pause &nbsp;·&nbsp; <kbd>M</kbd> mute
+        </p>
+      </div>
+    </div>
+
+    <button id="pause-btn" class="icon-btn" aria-label="Pause">❚❚</button>
+    <button id="mute-btn" class="icon-btn mute" aria-label="Toggle sound">♪</button>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
